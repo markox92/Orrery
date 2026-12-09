@@ -52,3 +52,10 @@ wallpaper, Windows' dark mode and do not disturb when you ask it to. The weather
 Open-Meteo, through YASB's weather service, while the dashboard or the settings are open. It starts `taskmgr.exe` and the Windows power settings page when you click
 those rings. Its settings window writes its choices to `settings.json` in Orrery's data folder, and a change of
 position rewrites the marked lines of `config.yaml`. It sends nothing else anywhere and writes no other files.
+
+
+<img width="1919" height="1079" alt="Screenshot 2026-12-09 012307" src="https://github.com/user-attachments/assets/492e56a5-fc2d-4244-987b-78ec44f3fbb7" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-09 012255" src="https://github.com/user-attachments/assets/6420eee4-fc05-4ee3-b584-d90cba20c6c0" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-09 011923" src="https://github.com/user-attachments/assets/a1843daf-49ff-4445-899e-afe0801fe3c8" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-09 011858" src="https://github.com/user-attachments/assets/636791a1-4ca2-4022-8479-015dc4b2dcf3" />
+
